@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>NSLocalNetworkUsageDescription</key><string>Para encontrar la impresora de etiquetas y enviarle los trabajos.</string>
+<key>NSBonjourServices</key><array><string>_pdl-datastream._tcp</string></array>
+<key>CFBundleURLTypes</key>
+<array>
+	<dict>
+		<key>CFBundleURLName</key>
+		<string>do.ajasociados.etiquetas.ios</string>
+		<key>CFBundleURLSchemes</key>
+		<array>
+			<string>etiquetas</string>
+		</array>
+	</dict>
+</array>
+</dict></plist>
